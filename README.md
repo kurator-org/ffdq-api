@@ -3,7 +3,9 @@
 API for making Fittness For Use Framework assertions in Data Quality reports.
 
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.891415.svg)](https://doi.org/10.5281/zenodo.891415)
+DOI: 10.5281/zenodo.891414
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.891414.svg)](https://doi.org/10.5281/zenodo.891414)
 
 
 
